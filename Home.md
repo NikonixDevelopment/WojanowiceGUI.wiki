@@ -19,46 +19,55 @@ JAVA:
 
 ***
 **Java 1.21 `✅OBSŁUGUJE WojanowiceGUI✅` `✅NAJNOWSZE WYDANIE✅`     `❌NIEOBSŁUGIWANE PRZEZ WOJANOWICEMC.PL❌`**
-
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.21-WojanowiceGUI.zip
 ***
 
 
 ***
 **Java 1.20.5-1.20.6 `✅OBSŁUGUJE WojanowiceGUI✅` `❌NIEOBSŁUGIWANE PRZEZ WOJANOWICEMC.PL❌`**
-
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.20.5-1.20.6-WojanowiceGUI.zip
 
 ***
 **Java 1.20.3-1.20.4** `✅OBSŁUGUJE WojanowiceGUI✅` `✅NAJNOWSZA OBSŁUGIWANA WERSJA WOJANOWICEMC.PL✅` `✅OBSŁUGUJE WOJANOWICEMC.PL✅`**
-
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.20.3-1.20.4-WojanowiceGUI.zip
 
 ***
 **Java 1.20.2** `✅OBSŁUGUJE WojanowiceGUI✅` `✅OBSŁUGUJE WOJANOWICEMC.PL✅`**
-
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.20.2-WojanowiceGUI.zip
 
 ***
 **Java 1.20-1.20.1** `✅OBSŁUGUJE WojanowiceGUI✅` `✅OBSŁUGUJE WOJANOWICEMC.PL✅` 
-
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.20-1.20.1-WojanowiceGUI.zip
 ***
 **Java 1.19.4** `✅OBSŁUGUJE WojanowiceGUI✅` `✅OFICJALNA WERSJA WOJANOWICEMC.PL✅` `✅OBSŁUGUJE WOJANOWICEMC.PL✅`
-
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.19.4-WojanowiceGUI.zip
 ***
 **Java 1.19.3 `✅OBSŁUGUJE WojanowiceGUI✅` `❌NIEOBSŁUGIWANE PRZEZ WOJANOWICEMC.PL❌`**
-
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.19.3-WojanowiceGUI.zip
 ***
 **Java 1.19-1.19.2 `✅OBSŁUGUJE WojanowiceGUI✅` `❌NIEOBSŁUGIWANE PRZEZ WOJANOWICEMC.PL❌`**
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.19-1.19.2-WojanowiceGUI.zip
 ***
 **Java 1.18-1.18.2 `✅OBSŁUGUJE WojanowiceGUI✅` `❌NIEOBSŁUGIWANE PRZEZ WOJANOWICEMC.PL❌`**
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.18-1.18.2-WojanowiceGUI.zip
 ***
 **Java 1.17-1.17.1 `✅OBSŁUGUJE WojanowiceGUI✅` `❌NIEOBSŁUGIWANE PRZEZ WOJANOWICEMC.PL❌`**
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.17-1.17.1-WojanowiceGUI.zip
 ***
 **Java 1.16.2-1.16.5 `✅OBSŁUGUJE WojanowiceGUI✅` `❌NIEOBSŁUGIWANE PRZEZ WOJANOWICEMC.PL❌`**
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.16.2-1.16.5-WojanowiceGUI.zip
 ***
 **Java 1.15-1.16.1 `✅OBSŁUGUJE WojanowiceGUI✅` `❌NIEOBSŁUGIWANE PRZEZ WOJANOWICEMC.PL❌`**
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.15-1.16.1-WojanowiceGUI.zip
 ***
 **Java 1.13-1.14.4 `✅OBSŁUGUJE WojanowiceGUI✅` `❌NIEOBSŁUGIWANE PRZEZ WOJANOWICEMC.PL❌`**
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.13-1.14.4-WojanowiceGUI.zip
 ***
 **Java 1.11-1.12.2 `✅OBSŁUGUJE WojanowiceGUI✅` `❌NIEOBSŁUGIWANE PRZEZ WOJANOWICEMC.PL❌`**
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.11-1.12.2-WojanowiceGUI.zip
 ***
 **Java 1.9-1.10.2 `✅OBSŁUGUJE WojanowiceGUI✅` `❌NIEOBSŁUGIWANE PRZEZ WOJANOWICEMC.PL❌`**
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.9-1.10.2-WojanowiceGUI.zip
 ***
 **Java 1.6.1-1.8.9 `✅OBSŁUGUJE WojanowiceGUI✅` `❌NIEOBSŁUGIWANE PRZEZ WOJANOWICEMC.PL❌`**
+https://github.com/NikonixDevelopment/WojanowiceGUI/blob/main/1.6.1-1.8.9-WojanowiceGUI.zip
